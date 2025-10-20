@@ -1,0 +1,7 @@
+[
+  { "Source": "Solution.sln", "Destination": "{{ApiProjectName}}.sln" },
+  { "Source": "src/api/Api.csproj", "Destination": "src/{{ApiProjectName}}/{{ApiProjectName}}.csproj" },
+  { "Source": "src/api/Program.cs", "Destination": "src/{{ApiProjectName}}/Program.cs" },
+  { "Source": "src/api/appsettings.json", "Destination": "src/{{ApiProjectName}}/appsettings.json" },
+  { "Source": "docker/docker-compose.yml", "Destination": "docker-compose.yml" }
+]

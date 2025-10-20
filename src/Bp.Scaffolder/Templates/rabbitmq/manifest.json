@@ -1,0 +1,6 @@
+[
+  {
+    "Source": "docker/docker-compose.rabbit.yml",
+    "Destination": "docker-compose.rabbit.yml"
+  }
+]

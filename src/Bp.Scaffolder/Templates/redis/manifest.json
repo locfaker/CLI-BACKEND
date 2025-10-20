@@ -1,0 +1,6 @@
+[
+  {
+    "Source": "docker/docker-compose.redis.yml",
+    "Destination": "docker-compose.redis.yml"
+  }
+]
